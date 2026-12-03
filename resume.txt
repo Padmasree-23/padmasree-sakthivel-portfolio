@@ -1,0 +1,28 @@
+PADMASREE SAKTHIVEL
+Business Analyst · InsurTech & P&C Insurance
+Madurai, Tamil Nadu, India · spadmasree15@gmail.com · linkedin.com/in/padmasree-s
+
+SUMMARY
+Domain-focused business analyst turning insurance requirements into clear, buildable solutions. Computer science background with a QA mindset.
+
+EXPERIENCE
+Business Analyst — Solartis Technology Services, Madurai (JUL 2024 – PRESENT)
+- Lead stakeholder interviews and requirements workshops.
+- Author BRDs, FRDs, use cases, and acceptance criteria.
+- Model policy issuance and claims workflows, configure Drools business rules, validate APIs in Postman, coordinate UAT and Jenkins releases.
+
+Quality Analyst Intern — Solartis Technology Services, Coimbatore (JAN 2024 – JUL 2024)
+- Interpreted business requirements across 2+ projects and executed UAT scenarios.
+- Refined user stories into testable acceptance criteria; moved into business analysis within 6 months.
+
+DELIVERY IMPACT
+~20% improved project stability · ~25% reduction in defects · rework items per sprint reduced from 5 to 2
+
+EDUCATION
+B.E. Computer Science and Engineering — Hindusthan Institute of Technology, Coimbatore (AUG 2020 – MAY 2024)
+
+CERTIFICATIONS
+Business Analysis Fundamentals (Microsoft) · Foundations of UX Design (Google) · OCI AI Foundations, Generative AI Professional, Oracle AI Vector Search, Data Science (Oracle) · Machine Learning & Computer Networking (Infosys Springboard) · Python Basic (HackerRank)
+
+SKILLS
+Requirements gathering, BRD/FRD, user stories, gap analysis, UAT, API testing (Postman), SQL, Advanced Excel/Power Pivot, Power BI, Python/Pandas, Agile/Scrum, SDLC, Jenkins, JIRA, Confluence, MS Visio, Figma, Drools, Power Automate, UiPath

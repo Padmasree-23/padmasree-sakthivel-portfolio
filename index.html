@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Padmasree Sakthivel | Business Analyst</title>
+  <meta name="description" content="Business Analyst specializing in InsurTech, requirements gathering, process mapping, UAT, and Agile solution delivery.">
+  <meta name="theme-color" content="#030508">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orbs" aria-hidden="true">
+    <span class="orb orb-1"></span>
+    <span class="orb orb-2"></span>
+    <span class="orb orb-3"></span>
+  </div>
+
+  <!-- Site Header -->
+  <header class="site-header" id="site-header">
+    <a class="logo" href="#top" aria-label="Padmasree Sakthivel Home">
+      <span class="logo-mark" aria-hidden="true">◆</span>
+      Padmasree <span>.BA</span>
+    </a>
+
+    <nav class="nav" aria-label="Main">
+      <a href="#about" data-nav="about">About</a>
+      <a href="#skills" data-nav="skills">Skills</a>
+      <a href="#projects" data-nav="projects">Projects</a>
+      <a href="#experience" data-nav="experience">Experience</a>
+      <a href="#terminal" data-nav="terminal">Terminal</a>
+      <a href="#contact" data-nav="contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-outline btn-sm hide-mobile" href="Padmasree.pdf" download>
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        Resume
+      </a>
+      <a class="btn btn-glow btn-sm" href="#contact">Hire Me</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-nav" aria-label="Mobile Navigation">
+      <a href="#about">01. About</a>
+      <a href="#skills">02. Skills &amp; Arsenal</a>
+      <a href="#projects">03. Projects</a>
+      <a href="#experience">04. Experience &amp; Certs</a>
+      <a href="#terminal">05. Interactive Terminal</a>
+      <a href="#contact">06. Contact</a>
+      <div class="mobile-nav-actions">
+        <a class="btn btn-glow" href="#contact">Hire Me</a>
+        <a class="btn btn-outline" href="Padmasree.pdf" download>Download Resume (PDF)</a>
+      </div>
+    </nav>
+  </div>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <canvas id="hero-3d-canvas" class="hero-3d-canvas" aria-hidden="true"></canvas>
+
+      <div class="hero-text reveal">
+        <p class="status"><span class="dot"></span> OPEN TO BUSINESS ANALYST OPPORTUNITIES</p>
+        <p class="eyebrow">TURNING COMPLEXITY INTO CLARITY</p>
+        <h1>Padmasree<br><span class="h1-accent">Sakthivel</span></h1>
+        <p class="role">
+          <span>Business Analyst</span>
+          <span class="role-sep">·</span>
+          <span class="role-rotator" id="role-rotator">InsurTech &amp; P&amp;C Insurance</span>
+        </p>
+        <p class="lead">I turn complex insurance requirements into clear, buildable solutions. With a computer science background and a QA mindset, I bridge business and technology—from forms analysis and data mapping to product configuration—so what ships actually works for the people who use it.</p>
+
+        <div class="actions">
+          <a class="btn btn-glow" href="#contact">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3l1.9 5.8L20 10l-6.1 1.2L12 17l-1.9-5.8L4 10l6.1-1.2L12 3z"/></svg>
+            Hire Me
+          </a>
+          <a class="btn btn-outline" href="Padmasree.pdf" download>
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="12" y1="18" x2="12" y2="12"/><polyline points="9 15 12 18 15 15"/></svg>
+            Resume (PDF)
+          </a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/padmasree-s-analyst/" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            LinkedIn
+          </a>
+          <button class="btn btn-ghost copy-btn" type="button" data-copy="spadmasree15@gmail.com" data-copy-label="Email copied!">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+            Copy Email
+          </button>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="hero-metric">
+            <strong>~20%</strong>
+            <span>Stability Boost</span>
+          </div>
+          <div class="hero-metric">
+            <strong>~25%</strong>
+            <span>Fewer Defects</span>
+          </div>
+          <div class="hero-metric">
+            <strong>5 → 2</strong>
+            <span>Sprint Rework</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3D Interactive Profile Showcase -->
+      <div class="hero-stage reveal">
+        <figure class="hero-card tilt-3d" data-tilt-max="12">
+          <div class="card-glare" aria-hidden="true"></div>
+
+          <div class="orbit-stage" aria-hidden="true">
+            <span class="orbit-ring orbit-ring-1"></span>
+            <span class="orbit-ring orbit-ring-2"></span>
+            <span class="orbit-ring orbit-ring-3"></span>
+          </div>
+
+          <div class="avatar-wrap depth-2">
+            <img src="images/profile.jpeg" alt="Portrait of Padmasree Sakthivel">
+            <span class="avatar-badge" title="Verified Business Analyst">BA · CS</span>
+          </div>
+
+          <span class="float-chip chip-tl depth-3">InsurTech &amp; P&amp;C</span>
+          <span class="float-chip chip-tr depth-3">QA → BA Mindset</span>
+          <span class="float-chip chip-bl depth-3">Drools &amp; APIs</span>
+
+          <figcaption class="depth-1">
+            <strong>Padmasree Sakthivel</strong>
+            <span>Business Analyst</span>
+            <em>Analyze &nbsp;•&nbsp; Improve &nbsp;•&nbsp; Transform</em>
+            <div class="socials">
+              <a href="https://www.linkedin.com/in/padmasree-s-analyst/" aria-label="LinkedIn" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+              </a>
+              <a href="https://github.com/" aria-label="GitHub" target="_blank" rel="noopener">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.8-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.3.5-2.4 1.2-3.2 0-.4-.5-1.6.2-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.6.2 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .3z"/></svg>
+              </a>
+              <a href="mailto:spadmasree15@gmail.com" aria-label="Email Padmasree">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+              </a>
+            </div>
+          </figcaption>
+        </figure>
+      </div>
+
+      <a class="scroll-hint" href="#about">
+        <span>SCROLL TO EXPLORE</span>
+        <i class="scroll-arrow" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">// 01. OVERVIEW</p>
+        <h2 class="section-title">The Analyst <span class="hl">Profile</span></h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-media-col reveal">
+          <div class="media-frame tilt-3d" data-tilt-max="7">
+            <div class="card-glare" aria-hidden="true"></div>
+            <div class="media-topbar">
+              <span class="media-tag"><i class="dot"></i> WORKFLOW_REEL.MP4</span>
+              <button class="media-toggle" id="video-toggle" type="button" aria-label="Pause video">Pause</button>
+            </div>
+            <video class="ba-profile-video" id="ba-video" autoplay loop muted playsinline preload="metadata" aria-label="Business Analyst workflow animation">
+              <source src="videos/profile-video.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+            <div class="media-caption">
+              <span>Solartis Technology Services</span>
+              <strong>QA Intern → Business Analyst</strong>
+            </div>
+          </div>
+
+          <div class="quick-facts">
+            <div class="fact-item">
+              <span class="fact-label">DOMAIN</span>
+              <strong>P&amp;C &amp; Commercial Insurance</strong>
+            </div>
+            <div class="fact-item">
+              <span class="fact-label">LOCATION</span>
+              <strong>Madurai, Tamil Nadu, India</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content-col reveal">
+          <p class="statement">I am a <span class="hl">domain-focused business analyst</span> turning business requirements into solutions that matter.</p>
+
+          <div class="about-body">
+            <p>I started as a QA intern at Solartis and moved into business analysis. That start still shapes my work: I read a requirement, a rule, or a user story and ask what happens when it goes wrong.</p>
+            <p>Day to day I analyze requirements and business rules, map them to data structures, write user stories and acceptance criteria, and follow issues from root cause to resolution. I build small Python tools to take the repetitive analysis off the table so the team's time goes into the judgement calls.</p>
+
+            <ul class="chips" aria-label="Primary daily tools">
+              <li>JIRA</li><li>Confluence</li><li>MS Visio</li><li>Postman</li>
+              <li>SQL</li><li>Advanced Excel</li><li>Agile</li><li>Figma</li>
+            </ul>
+
+            <div class="actions">
+              <a class="btn btn-glow" href="Padmasree.pdf" download>
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                Download Resume (PDF)
+              </a>
+              <a class="btn btn-outline" href="resume.txt" download>Plain Text (.txt)</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">// 02. CAPABILITIES</p>
+        <h2 class="section-title">Technical <span class="hl">Arsenal</span></h2>
+        <p class="section-sub">Filter by discipline to explore the tools, frameworks, and domain strengths I bring to delivery teams.</p>
+      </div>
+
+      <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+        <button class="filter-pill is-active" type="button" data-filter="all" data-target="skills-grid">All Domains</button>
+        <button class="filter-pill" type="button" data-filter="analysis" data-target="skills-grid">Analysis &amp; Docs</button>
+        <button class="filter-pill" type="button" data-filter="qa" data-target="skills-grid">Testing &amp; QA</button>
+        <button class="filter-pill" type="button" data-filter="data" data-target="skills-grid">Data &amp; Reporting</button>
+        <button class="filter-pill" type="button" data-filter="agile" data-target="skills-grid">Agile &amp; Tools</button>
+        <button class="filter-pill" type="button" data-filter="insurance" data-target="skills-grid">InsurTech &amp; Automation</button>
+      </div>
+
+      <div class="card-grid" id="skills-grid">
+        <article class="card tilt-3d reveal" data-category="analysis" data-tilt-max="8">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">◈</div>
+          <h3>Business Analysis</h3>
+          <ul class="tags"><li>Requirements gathering</li><li>BRD / FRD</li><li>User stories</li><li>Gap analysis</li></ul>
+        </article>
+        <article class="card tilt-3d reveal" data-category="qa" data-tilt-max="8">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">✓</div>
+          <h3>Testing &amp; Quality</h3>
+          <ul class="tags"><li>UAT execution</li><li>Postman / API testing</li><li>Defect lifecycle</li><li>Regression testing</li></ul>
+        </article>
+        <article class="card tilt-3d reveal" data-category="data" data-tilt-max="8">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">▤</div>
+          <h3>Data &amp; Reporting</h3>
+          <ul class="tags"><li>SQL</li><li>Advanced Excel / Power Pivot</li><li>Power BI</li><li>Python / Pandas</li></ul>
+        </article>
+        <article class="card tilt-3d reveal" data-category="agile" data-tilt-max="8">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">↻</div>
+          <h3>Agile &amp; Delivery</h3>
+          <ul class="tags"><li>Agile / Scrum</li><li>SDLC</li><li>Jenkins / CI/CD</li><li>Release management</li></ul>
+        </article>
+        <article class="card tilt-3d reveal" data-category="agile" data-tilt-max="8">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">⌘</div>
+          <h3>Tools &amp; Design</h3>
+          <ul class="tags"><li>JIRA / Bugzilla</li><li>Confluence</li><li>MS Visio / draw.io</li><li>Figma / Wireframes</li></ul>
+        </article>
+        <article class="card tilt-3d reveal" data-category="insurance" data-tilt-max="8">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">⚡</div>
+          <h3>Insurance &amp; Automation</h3>
+          <ul class="tags"><li>Policy management</li><li>Rating &amp; pricing</li><li>Drools</li><li>Power Automate / UiPath</li></ul>
+        </article>
+      </div>
+
+      <div class="section-head reveal">
+        <h2 class="section-title sub">Business Analysis <span class="hl">Expertise</span></h2>
+        <p class="section-sub">Turning business needs into clear requirements, reliable solutions and measurable outcomes.</p>
+      </div>
+
+      <div class="expertise reveal">
+        <div class="exp-panel">
+          <h4>Business Analysis Tools</h4>
+          <ul><li>JIRA and Bugzilla</li><li>MS Visio and draw.io</li><li>Confluence</li><li>Wireframing tools</li></ul>
+        </div>
+        <div class="exp-panel">
+          <h4>Documentation &amp; Requirements</h4>
+          <ul><li>Requirements gathering</li><li>BRD, FRD and functional specifications</li><li>Use cases and user stories</li><li>Acceptance criteria</li><li>Process maps, workflows and gap analysis</li></ul>
+        </div>
+        <div class="exp-panel">
+          <h4>Testing &amp; Quality Assurance</h4>
+          <ul><li>UAT planning and execution</li><li>Bug analysis and root cause investigation</li><li>Defect tracking and regression testing</li><li>API validation and Postman testing</li><li>Test case review and defect lifecycle management</li></ul>
+        </div>
+        <div class="exp-panel">
+          <h4>Methodologies &amp; Practices</h4>
+          <ul><li>Agile (Scrum) and SDLC</li><li>Continuous Integration/Delivery (CI/CD)</li><li>Jenkins and release management</li><li>Stakeholder and cross-functional collaboration</li></ul>
+        </div>
+        <div class="exp-panel">
+          <h4>Data Analysis &amp; Reporting</h4>
+          <ul><li>Excel, Pivot Tables and Power Pivot</li><li>VLOOKUP</li><li>Power BI Desktop</li></ul>
+        </div>
+        <div class="exp-panel">
+          <h4>Programming &amp; Databases</h4>
+          <ul><li>SQL — data validation and queries</li><li>Python</li><li>Pandas and NumPy</li></ul>
+        </div>
+        <div class="exp-panel">
+          <h4>Insurance Domain</h4>
+          <ul><li>Policy management</li><li>Rating and pricing engine</li><li>Commercial insurance (InsurTech)</li></ul>
+        </div>
+        <div class="exp-panel">
+          <h4>Developer &amp; Automation Tools</h4>
+          <ul><li>Jupyter Notebook</li><li>Power BI Desktop</li><li>Power Automate</li><li>UiPath</li><li>Building basic workflows to automate repetitive tasks</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">// 03. CLIENT WORK</p>
+        <h2 class="section-title">Project <span class="hl">Contributions</span></h2>
+        <p class="section-sub">Selected client projects at Solartis. Project details are kept high-level to respect client confidentiality.</p>
+      </div>
+
+      <!-- Interactive BA Delivery Pipeline Strip -->
+      <div class="ba-pipeline reveal" aria-label="Business Analysis Delivery Workflow">
+        <div class="pipe-step"><span>01</span><strong>Elicitation</strong></div>
+        <div class="pipe-arrow" aria-hidden="true">→</div>
+        <div class="pipe-step"><span>02</span><strong>BRD &amp; Data Mapping</strong></div>
+        <div class="pipe-arrow" aria-hidden="true">→</div>
+        <div class="pipe-step"><span>03</span><strong>Rules &amp; APIs</strong></div>
+        <div class="pipe-arrow" aria-hidden="true">→</div>
+        <div class="pipe-step"><span>04</span><strong>UAT Validation</strong></div>
+        <div class="pipe-arrow" aria-hidden="true">→</div>
+        <div class="pipe-step"><span>05</span><strong>Release</strong></div>
+      </div>
+
+      <article class="project tilt-3d reveal" data-tilt-max="4">
+        <div class="card-glare" aria-hidden="true"></div>
+        <div class="project-top">
+          <div>
+            <p class="project-no">01 / SOLARTIS · INSURTECH</p>
+            <h3>Verdant</h3>
+          </div>
+          <span class="project-badge">Commercial Insurance</span>
+        </div>
+        <ul class="tags"><li>Business analysis</li><li>Requirements</li><li>UAT</li><li>Agile delivery</li></ul>
+        <div class="project-cols">
+          <div><h5>PROJECT CONTEXT</h5><p>Part of my commercial insurance project portfolio at Solartis, connecting business requirements with development and quality assurance.</p></div>
+          <div><h5>MY CONTRIBUTION</h5><p>Requirements elicitation, functional documentation, acceptance criteria, stakeholder collaboration, and delivery validation.</p></div>
+          <div><h5>DELIVERY APPROACH</h5><p>Translate business needs into traceable user stories. Collaborate with cross-functional teams, validate APIs, and coordinate UAT and release readiness.</p></div>
+        </div>
+        <p class="outcome"><strong>PORTFOLIO-WIDE OUTCOMES</strong> ~20% improved stability · ~25% fewer defects · Sprint rework reduced from 5 to 2.</p>
+      </article>
+
+      <article class="project tilt-3d reveal" data-tilt-max="4">
+        <div class="card-glare" aria-hidden="true"></div>
+        <div class="project-top">
+          <div>
+            <p class="project-no">02 / SOLARTIS · INSURTECH</p>
+            <h3>RT Connector</h3>
+          </div>
+          <span class="project-badge">API &amp; Integration</span>
+        </div>
+        <ul class="tags"><li>Business analysis</li><li>Requirements</li><li>UAT</li><li>Agile delivery</li></ul>
+        <div class="project-cols">
+          <div><h5>PROJECT CONTEXT</h5><p>Part of my commercial insurance project portfolio at Solartis, connecting business requirements with development and quality assurance.</p></div>
+          <div><h5>MY CONTRIBUTION</h5><p>Requirements elicitation, functional documentation, acceptance criteria, stakeholder collaboration, and delivery validation.</p></div>
+          <div><h5>DELIVERY APPROACH</h5><p>Translate business needs into traceable user stories. Collaborate with cross-functional teams, validate APIs, and coordinate UAT and release readiness.</p></div>
+        </div>
+        <p class="outcome"><strong>PORTFOLIO-WIDE OUTCOMES</strong> ~20% improved stability · ~25% fewer defects · Sprint rework reduced from 5 to 2.</p>
+      </article>
+
+      <article class="project tilt-3d reveal" data-tilt-max="4">
+        <div class="card-glare" aria-hidden="true"></div>
+        <div class="project-top">
+          <div>
+            <p class="project-no">03 / SOLARTIS · INSURTECH</p>
+            <h3>CoverWhale</h3>
+          </div>
+          <span class="project-badge">Policy &amp; Rules</span>
+        </div>
+        <ul class="tags"><li>Business analysis</li><li>Requirements</li><li>UAT</li><li>Agile delivery</li></ul>
+        <div class="project-cols">
+          <div><h5>PROJECT CONTEXT</h5><p>Part of my commercial insurance project portfolio at Solartis, connecting business requirements with development and quality assurance.</p></div>
+          <div><h5>MY CONTRIBUTION</h5><p>Requirements elicitation, functional documentation, acceptance criteria, stakeholder collaboration, and delivery validation.</p></div>
+          <div><h5>DELIVERY APPROACH</h5><p>Translate business needs into traceable user stories. Collaborate with cross-functional teams, validate APIs, and coordinate UAT and release readiness.</p></div>
+        </div>
+        <p class="outcome"><strong>PORTFOLIO-WIDE OUTCOMES</strong> ~20% improved stability · ~25% fewer defects · Sprint rework reduced from 5 to 2.</p>
+      </article>
+
+      <h2 class="section-title sub reveal">The Analyst <span class="hl">Mindset</span></h2>
+      <div class="card-grid three">
+        <article class="card tilt-3d reveal" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">01</div>
+          <h3>Clarity first</h3>
+          <p>Make complex requirements clear, actionable, and testable.</p>
+        </article>
+        <article class="card tilt-3d reveal" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">02</div>
+          <h3>Quality by design</h3>
+          <p>Build acceptance criteria and validation into the delivery process.</p>
+        </article>
+        <article class="card tilt-3d reveal" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <div class="card-icon" aria-hidden="true">03</div>
+          <h3>Value-driven delivery</h3>
+          <p>Connect every solution to the business problem it needs to solve.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">// 04. JOURNEY</p>
+        <h2 class="section-title">Professional <span class="hl">Experience</span></h2>
+      </div>
+
+      <ol class="timeline">
+        <li class="reveal">
+          <div class="timeline-card tilt-3d" data-tilt-max="4">
+            <div class="card-glare" aria-hidden="true"></div>
+            <p class="date"><span class="date-pill">CURRENT</span> JUL 2024 — PRESENT</p>
+            <h3>Business Analyst</h3>
+            <p class="org">Solartis Technology Services · Madurai</p>
+            <p>Lead stakeholder interviews and requirements workshops. Author BRDs, FRDs, use cases, and acceptance criteria. Model policy issuance and claims workflows, configure Drools business rules, validate APIs in Postman, and coordinate UAT and Jenkins releases.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="timeline-card tilt-3d" data-tilt-max="4">
+            <div class="card-glare" aria-hidden="true"></div>
+            <p class="date">JAN 2024 — JUL 2024</p>
+            <h3>Quality Analyst Intern</h3>
+            <p class="org">Solartis Technology Services · Coimbatore</p>
+            <p>Interpreted business requirements across 2+ projects and executed UAT scenarios. Refined user stories into testable acceptance criteria and transitioned into business analysis responsibilities within 6 months.</p>
+          </div>
+        </li>
+        <li class="reveal">
+          <div class="timeline-card tilt-3d" data-tilt-max="4">
+            <div class="card-glare" aria-hidden="true"></div>
+            <p class="date">AUG 2020 — MAY 2024</p>
+            <h3>B.E. Computer Science and Engineering</h3>
+            <p class="org">Hindusthan Institute of Technology, Coimbatore</p>
+            <p class="kicker">ACADEMIC FOUNDATION</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="section-head reveal">
+        <h2 class="section-title sub">Learning &amp; <span class="hl">Certifications</span></h2>
+      </div>
+
+      <div class="filter-bar reveal" role="tablist" aria-label="Filter certifications">
+        <button class="filter-pill is-active" type="button" data-filter="all" data-target="certs-grid">All (8)</button>
+        <button class="filter-pill" type="button" data-filter="baux" data-target="certs-grid">BA &amp; UX</button>
+        <button class="filter-pill" type="button" data-filter="ai" data-target="certs-grid">AI &amp; Data</button>
+        <button class="filter-pill" type="button" data-filter="tech" data-target="certs-grid">Python &amp; Core Tech</button>
+      </div>
+
+      <div class="card-grid certs" id="certs-grid">
+        <article class="card tilt-3d reveal" data-category="baux" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="cert-issuer">Microsoft</span>
+          <h3>Business Analysis Fundamentals</h3>
+          <p>Coursera</p>
+        </article>
+        <article class="card tilt-3d reveal" data-category="baux" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="cert-issuer">Google</span>
+          <h3>Foundations of UX Design</h3>
+          <p>Coursera</p>
+        </article>
+        <article class="card tilt-3d reveal" data-category="ai" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="cert-issuer">Oracle</span>
+          <h3>OCI AI Foundations</h3>
+          <p>Oracle Cloud</p>
+        </article>
+        <article class="card tilt-3d reveal" data-category="ai" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="cert-issuer">Oracle</span>
+          <h3>Generative AI Professional</h3>
+          <p>Oracle Cloud</p>
+        </article>
+        <article class="card tilt-3d reveal" data-category="ai" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="cert-issuer">Oracle</span>
+          <h3>Oracle AI Vector Search</h3>
+          <p>Oracle Cloud</p>
+        </article>
+        <article class="card tilt-3d reveal" data-category="ai" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="cert-issuer">Oracle</span>
+          <h3>Data Science</h3>
+          <p>Oracle Cloud</p>
+        </article>
+        <article class="card tilt-3d reveal" data-category="tech" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="cert-issuer">Infosys</span>
+          <h3>Machine Learning &amp; Computer Networking</h3>
+          <p>Infosys Springboard</p>
+        </article>
+        <article class="card tilt-3d reveal" data-category="tech" data-tilt-max="9">
+          <div class="card-glare" aria-hidden="true"></div>
+          <span class="cert-issuer">HackerRank</span>
+          <h3>Python (Basic)</h3>
+          <p>Skill Certification</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- TERMINAL -->
+    <section id="terminal" class="section">
+      <div class="section-head reveal">
+        <p class="eyebrow">// 05. INTERACTIVE CONSOLE</p>
+        <h2 class="section-title">Try the <span class="hl">Terminal</span></h2>
+        <p class="section-sub">Click any quick command below or type directly (supports <kbd>Tab</kbd> autocomplete and <kbd>↑</kbd>/<kbd>↓</kbd> history).</p>
+      </div>
+
+      <div class="terminal-wrap reveal">
+        <div class="terminal" id="term">
+          <div class="term-bar">
+            <div class="term-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+            <span>guest@padmasree: ~</span>
+            <span class="term-status">PadmaOS v2.0</span>
+          </div>
+
+          <div class="term-quick" id="term-quick" aria-label="Quick terminal commands">
+            <button type="button" data-cmd="help">help</button>
+            <button type="button" data-cmd="about">about</button>
+            <button type="button" data-cmd="experience">experience</button>
+            <button type="button" data-cmd="projects">projects</button>
+            <button type="button" data-cmd="skills">skills</button>
+            <button type="button" data-cmd="certs">certs</button>
+            <button type="button" data-cmd="contact">contact</button>
+            <button type="button" data-cmd="resume">resume</button>
+            <button type="button" data-cmd="clear">clear</button>
+          </div>
+
+          <div class="term-body" id="term-body" aria-live="polite">
+            <div>Welcome to PadmaOS v2.0 — Interactive Analyst Shell</div>
+            <div>Click a command pill above or type ‘help’ to explore.</div>
+          </div>
+
+          <form class="term-input" id="term-form" autocomplete="off">
+            <label for="term-cmd">guest:~$</label>
+            <input id="term-cmd" type="text" placeholder="Type a command (e.g. help, projects, resume)..." spellcheck="false" autocapitalize="off">
+          </form>
+        </div>
+
+        <div class="actions center">
+          <a class="btn btn-outline" href="Padmasree.pdf" download>Download Resume (PDF)</a>
+          <a class="btn btn-ghost" href="resume.txt" download>Download Resume (.txt)</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- IMPACT -->
+    <section class="section impact">
+      <div class="section-head reveal">
+        <p class="eyebrow">// 06. MEASURABLE VALUE</p>
+        <h2 class="section-title">Delivery <span class="hl">Impact</span></h2>
+      </div>
+      <div class="stats">
+        <div class="stat-card tilt-3d reveal" data-tilt-max="8">
+          <div class="card-glare" aria-hidden="true"></div>
+          <strong class="counter" data-prefix="~" data-target="20" data-suffix="%">~20%</strong>
+          <span>Improved project stability</span>
+        </div>
+        <div class="stat-card tilt-3d reveal" data-tilt-max="8">
+          <div class="card-glare" aria-hidden="true"></div>
+          <strong class="counter" data-prefix="~" data-target="25" data-suffix="%">~25%</strong>
+          <span>Reduction in defects</span>
+        </div>
+        <div class="stat-card tilt-3d reveal" data-tilt-max="8">
+          <div class="card-glare" aria-hidden="true"></div>
+          <strong>5 → 2</strong>
+          <span>Rework items per sprint</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+      <div class="contact-card tilt-3d reveal" data-tilt-max="3">
+        <div class="card-glare" aria-hidden="true"></div>
+        <p class="eyebrow">// 07. CONNECT</p>
+        <h2 class="section-title">Let’s Build Something <span class="hl">Better.</span></h2>
+        <p class="section-sub">Looking for an analyst who brings clarity to complexity? Let’s talk about your team, your challenges, and the value we can create together.</p>
+
+        <div class="actions center">
+          <a class="btn btn-glow" href="mailto:spadmasree15@gmail.com">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+            Email Me
+          </a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/padmasree-s-analyst/" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+            LinkedIn
+          </a>
+          <button class="btn btn-outline copy-btn" type="button" data-copy="spadmasree15@gmail.com" data-copy-label="Email address copied!">Copy Email</button>
+          <button class="btn btn-outline copy-btn" type="button" data-copy="+91 9500712946" data-copy-label="Phone number copied!">Copy Phone</button>
+        </div>
+
+        <form class="quick-contact" id="quick-contact">
+          <div class="qc-row">
+            <input type="text" id="qc-name" placeholder="Your Name" required aria-label="Your Name">
+            <input type="text" id="qc-subject" placeholder="Topic / Role (e.g., Business Analyst Opportunity)" required aria-label="Subject">
+          </div>
+          <textarea id="qc-message" rows="3" placeholder="Write a quick note..." required aria-label="Message"></textarea>
+          <button class="btn btn-glow" type="submit">Open in Email Client →</button>
+        </form>
+
+        <p class="contact-line">Madurai, Tamil Nadu, India · <a class="inline-link" href="tel:+919500712946">(+91) 9500712946</a> · <a class="inline-link" href="mailto:spadmasree15@gmail.com">spadmasree15@gmail.com</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>Padmasree S · Business Analyst</span>
+    <span>© 2026 · Clarity. Collaboration. Meaningful impact.</span>
+  </footer>
+
+  <!-- Floating Back to Top -->
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/terminal.js"></script>
+</body>
+</html>
